@@ -46,6 +46,10 @@ function decimalToOctal($decimalNumber): string
         throw new \Exception('Please pass a valid Decimal Number for Converting it to an Octal Number.');
     }
 
+    if ($decimalNumber == 0) {
+        return '0';
+    }
+
     $octalNumber = '';
 
     $decimalNumber = (int) $decimalNumber;

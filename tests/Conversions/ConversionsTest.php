@@ -44,6 +44,10 @@ class ConversionsTest extends TestCase
 
     public function testDecimalToOctal()
     {
+        $this->assertSame('0', decimalToOctal(0));
+        $this->assertSame('0', decimalToOctal('0'));
+        $this->assertSame('1', decimalToOctal(1));
+        $this->assertSame('100', decimalToOctal(64));
         $this->assertEquals(10, decimalToOctal(8));
         $this->assertEquals(11, decimalToOctal(9));
         $this->assertEquals(1115, decimalToOctal(589));
